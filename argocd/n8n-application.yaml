@@ -8,7 +8,8 @@ metadata:
 spec:
   project: default
   sources:
-    - repoURL: oci://ghcr.io/n8n-io/n8n-helm-chart/n8n
+    - repoURL: ghcr.io/n8n-io/n8n-helm-chart
+      chart: n8n
       targetRevision: 1.0.0
       helm:
         valueFiles:
