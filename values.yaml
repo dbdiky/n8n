@@ -1,0 +1,14 @@
+queueMode:
+  enabled: false
+
+database:
+  type: sqlite
+
+redis:
+  enabled: false
+
+persistence:
+  enabled: true
+
+secretRefs:
+  existingSecret: n8n-core-secrets
