@@ -7,10 +7,10 @@ metadata:
     - resources-finalizer.argocd.argoproj.io
 spec:
   project: default
-  source:
-    repoURL: oci://ghcr.io/n8n-io/n8n-helm-chart/n8n
-    targetRevision: 1.0.0
-    helm:
+  sources:
+    - repoURL: oci://ghcr.io/n8n-io/n8n-helm-chart/n8n
+      targetRevision: 1.0.0
+      helm:
         valueFiles:
           - $values/values.yaml
     - repoURL: https://github.com/dbdiky/n8n.git
