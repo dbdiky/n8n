@@ -13,7 +13,7 @@ spec:
     helm:
         valueFiles:
           - $values/values.yaml
-    - repoURL: https://github.com/dbdiky/plex.git
+    - repoURL: https://github.com/dbdiky/n8n.git
       targetRevision: main
       ref: values
   destination:
