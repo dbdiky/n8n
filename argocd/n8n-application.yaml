@@ -11,7 +11,6 @@ spec:
     repoURL: oci://ghcr.io/n8n-io/n8n-helm-chart/n8n
     targetRevision: 1.0.0
     helm:
-        # releaseName: plex
         valueFiles:
           - $values/values.yaml
     - repoURL: https://github.com/dbdiky/plex.git
