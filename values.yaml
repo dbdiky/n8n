@@ -20,9 +20,9 @@ service:
 
 # Replace 192.168.86.10 with the EXTERNAL-IP from: kubectl -n n8n get svc
 editor:
-  url: "http://192.168.86.10:5678"
+  url: "http://192.168.86.251:5678"
 webhook:
-  url: "http://192.168.86.10:5678"
+  url: "http://192.168.86.251:5678"
 
 env:
   main:
