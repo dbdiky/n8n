@@ -12,3 +12,19 @@ persistence:
 
 secretRefs:
   existingSecret: n8n-core-secrets
+
+# Expose n8n on a LoadBalancer IP over plain HTTP (no ingress/TLS)
+service:
+  type: LoadBalancer
+  port: 5678
+
+# Replace 192.168.86.10 with the EXTERNAL-IP from: kubectl -n n8n get svc
+editor:
+  url: "http://192.168.86.10:5678"
+webhook:
+  url: "http://192.168.86.10:5678"
+
+env:
+  main:
+    # Required to log in over plain HTTP; remove once you serve n8n via HTTPS
+    N8N_SECURE_COOKIE: "false"
