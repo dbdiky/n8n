@@ -19,7 +19,7 @@ service:
   port: 5678
   main:
     annotations:
-      lbipam.cilium.io/ips: "192.168.86.250"
+      metallb.io/loadBalancerIPs: "192.168.86.250""
 
 # Replace 192.168.86.10 with the EXTERNAL-IP from: kubectl -n n8n get svc
 editor:
